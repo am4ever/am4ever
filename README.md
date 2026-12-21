@@ -11,7 +11,7 @@
 
 
 ### Glad to see you here!  
-I‘m currently a Master's student in Artificial Intelligence (AI) at HKUST(GZ), with research interests in AI Agents. I am deeply interested in cutting-edge technologies and applications in the field of AI. I actively participate in data science competitions, accumulating experience and achievements in relevant fields. 
+I am an NLP Algorithm Engineer specializing in agent harness design, intent recognition, and model training. I stay closely tuned to cutting-edge AI technologies and real-world applications, and I actively draw on my data science competition background to drive pragmatic, high-reliability engineering.
 
 Looking forward to exchanging ideas with you.  
   
@@ -21,8 +21,6 @@ Looking forward to exchanging ideas with you.
 
 ## Rapidfire  
 <table><tr><td valign="top" width="50%">
-
-- 🌱 I’m currently learning Decision Planning by Reinforcement Learning.  
   
 
 - ❓ Ask me about anything related to LLMs and data science.  
